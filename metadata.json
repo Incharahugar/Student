@@ -1,0 +1,6 @@
+{
+  "name": "Academic Opportunity Explorer",
+  "description": "Explore and recommend valid academic and career opportunities using a backtracking-driven decision engine with interactive tree visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
